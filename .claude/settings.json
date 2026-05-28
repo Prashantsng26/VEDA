@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.notion.so)",
+      "mcp__claude_ai_Figma__get_metadata"
+    ]
+  }
+}
